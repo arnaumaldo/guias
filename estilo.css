@@ -1,0 +1,187 @@
+/* Estilo común de todas las guías. Cambiar aquí cambia la web entera. */
+:root{color-scheme:light dark;
+--fondo:light-dark(#ffffff,#141415);--suave:light-dark(#f4f3f1,#1e1e20);--tarjeta:light-dark(#ffffff,#28282b);
+--tinta:light-dark(#18181a,#f1f0ee);--gris:light-dark(#5b5b60,#b3b2b0);--linea:light-dark(#dedcd8,#3c3c40);
+--tono:light-dark(#222225,#f1f0ee);--sobre:light-dark(#ffffff,#18181a);
+--acento:light-dark(#b84a1b,#f59a6b);--sobreac:light-dark(#ffffff,#22120a);--marca:light-dark(#ffdfca,#633a24);
+--hondo:light-dark(#18181a,#28282b)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:500 17px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em;margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,60px);line-height:1.04;letter-spacing:-.04em}
+h2{font-size:clamp(29px,4.500vw,40px)}
+h3{font-size:22px}
+p{margin:0;max-width:60ch}
+b{font-weight:800}
+a{color:var(--acento);font-weight:700;text-underline-offset:4px}
+mark{background:linear-gradient(transparent 8%,var(--marca) 8% 92%,transparent 92%);color:var(--tinta);padding:0 .2em;margin:0 -.1em;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:focus-visible{outline:3px solid var(--tono);outline-offset:3px}
+.banda{padding:clamp(48px,7vw,88px) max(5vw,20px)}
+.in{max-width:1040px;margin:auto}
+.ico{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:2.200;stroke-linecap:round;stroke-linejoin:round}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 17px/1.25 Manrope,system-ui,sans-serif;text-align:center;text-decoration:none;min-height:56px;padding:12px 26px;border:2px solid var(--tono);border-radius:14px;background:none;color:var(--tono);cursor:pointer}
+.lleno{background:var(--tono);color:var(--sobre)}
+.seg,.sigue .btn{background:var(--acento);border-color:var(--acento);color:var(--sobreac)}
+button:hover,.btn:hover{filter:brightness(1.12)}
+
+/* Barra fija */
+.barra{position:sticky;top:0;z-index:5;background:var(--suave);border-bottom:1px solid var(--linea);padding:10px max(5vw,16px)}
+.barra .in{display:flex;align-items:center;gap:10px}
+.barra .yo{display:flex;align-items:center;gap:10px;margin-right:auto;color:var(--tinta);text-decoration:none;line-height:1.2}
+.barra img{width:40px;height:40px;border-radius:50%}
+.barra i{font-style:normal}.barra .yo span i{font-size:14px;font-weight:500;color:var(--gris)}.barra .yo b{display:block;font-size:16px}
+.barra .btn{min-height:44px;padding:6px 16px;font-size:15px;border-radius:11px}
+
+/* Portada de la guía */
+.portada{background:var(--suave);padding-block:clamp(36px,5vw,68px)}
+.portada .in{display:grid;gap:36px;align-items:center}
+.portada p{font-size:20px;line-height:1.5;margin:18px 0 26px}
+.portada small{display:block;margin-top:18px;font-size:15.500px;line-height:1.5;color:var(--gris)}
+.res{background:var(--tarjeta);border-radius:22px;padding:clamp(20px,3vw,30px);box-shadow:0 18px 50px rgba(24,24,26,.10)}
+.res h3{margin-bottom:8px}
+.res div{display:flex;gap:16px;align-items:center;padding:15px 0;border-bottom:1px solid var(--linea);line-height:1.4}
+.res .ico{color:var(--acento)}
+.res b{color:var(--tinta);display:block;font-size:18px}
+.res div span{color:var(--gris);font-size:16px}
+.res small{display:block;margin-top:14px;color:var(--gris);font-size:14px;line-height:1.45}
+
+/* Los pasos */
+.ruta{padding-inline:max(5vw,20px);border-top:1px solid var(--linea);background:var(--fondo)}
+.ruta .in{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.ruta a{display:flex;align-items:center;gap:12px;padding:20px 8px 20px 0;color:var(--tinta);text-decoration:none;line-height:1.25}
+.ruta a:hover{color:var(--tono)}
+.num{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--acento);color:var(--sobreac);font-weight:800;font-size:18px;line-height:1}
+.paso{border-top:1px solid var(--linea)}
+.paso .cab{display:flex;gap:18px;align-items:flex-start;margin-bottom:30px}
+.paso .cab .num{width:54px;height:54px;font-size:25px}
+.paso .cab p{margin-top:10px;font-size:18.500px;color:var(--gris)}
+.sig{display:inline-flex;align-items:center;gap:10px;margin-top:36px;font-size:18px}
+.sig::after{content:"";width:9px;height:9px;border:solid;border-width:0 2.500px 2.500px 0;transform:rotate(45deg) translate(-2px,-2px)}
+
+/* El mensaje que se copia */
+.mensaje{display:grid;gap:28px}
+.pide-caja{align-self:center}.pide-caja h3{margin-bottom:22px}
+.pide{list-style:none;margin:0;padding:0;display:grid;gap:20px;align-content:center}
+.pide li{display:flex;gap:16px;line-height:1.45}.pide .ico{color:var(--acento);margin-top:2px}
+.pide b{display:block;font-size:19px}.pide span{color:var(--gris)}
+.orden{border:2px solid var(--tono);border-radius:22px;overflow:hidden;background:var(--tarjeta)}
+.orden>b{display:block;padding:14px 22px;background:var(--tono);color:var(--sobre);font-size:16px}
+.texto{padding:20px 22px 6px;font-size:16px;line-height:1.6}.texto p{max-width:none;margin-bottom:12px}
+.orden>button{width:calc(100% - 44px);margin:6px 22px 22px;min-height:62px;font-size:19px}
+.gracias{margin:0 22px 22px;padding:20px;border-radius:14px;background:var(--suave)}.gracias .btn{width:100%;margin-top:14px}
+
+/* Listas numeradas y avisos */
+ol{list-style:none;counter-reset:n;margin:0;padding:0;display:grid;gap:18px}
+ol>li{counter-increment:n;position:relative;padding-left:46px;max-width:64ch}
+ol>li::before{content:counter(n);position:absolute;left:0;top:-1px;width:31px;height:31px;border-radius:50%;background:var(--marca);color:var(--tinta);display:grid;place-items:center;font-weight:800;font-size:15px;line-height:1}
+.aviso{background:var(--suave);border-radius:18px;padding:20px 24px;margin-bottom:32px}
+.aviso p{max-width:none}
+.perm{display:grid;gap:14px;margin-top:20px}
+.perm div{border-radius:18px;padding:20px 22px;background:var(--suave)}
+.perm b{display:block;font-size:26px;line-height:1.2;margin-bottom:6px}
+.sub{margin-top:52px}
+.nota{color:var(--gris);margin-top:28px;font-size:16px}
+
+/* Desplegables */
+details{border:1px solid var(--linea);border-radius:18px;margin-bottom:14px;background:var(--tarjeta)}
+summary{display:flex;align-items:center;gap:16px;padding:20px 22px;cursor:pointer;list-style:none;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary .ico{color:var(--acento)}
+summary span b{display:block;font-size:20px}summary span{color:var(--gris);font-size:16px}summary b{color:var(--tinta)}
+summary::after{content:"";margin-left:auto;flex:none;width:10px;height:10px;border:solid var(--tono);border-width:0 2.500px 2.500px 0;transform:rotate(45deg)}
+details[open] summary::after{transform:rotate(-135deg)}
+details>div{padding:6px 22px 26px}
+.fin{margin-top:22px}
+
+/* Seguir */
+.sigue{background:var(--hondo);color:#fff}
+.sigue .in{display:grid;gap:28px;align-items:center}
+.sigue img{width:clamp(120px,18vw,200px);height:auto;border-radius:50%}
+.sigue h2{font-size:clamp(32px,5vw,48px)}
+.sigue p{max-width:46ch;margin:14px 0 26px;font-size:19px;color:#d6d5d3}
+.sigue .btn{min-height:64px;font-size:20px;padding-inline:34px}
+
+/* Comentar y enviar */
+.dos{display:grid;gap:36px;margin-top:28px}
+.dos p{color:var(--gris);margin:8px 0 18px}
+.elige{display:flex;flex-wrap:wrap;gap:10px}
+.elige button{min-height:48px;padding:8px 16px;font-size:16px;border-width:1px;border-color:var(--linea);color:var(--tinta)}
+.elige button[aria-pressed=true]{background:var(--marca);border-color:transparent}
+
+/* Fichas de guías */
+.fichas{display:grid;gap:16px;margin:28px 0}
+.guia{display:flex;flex-direction:column;background:var(--suave);border-radius:20px;padding:26px;color:var(--tinta);text-decoration:none;font-size:24px;font-weight:800;line-height:1.2;letter-spacing:-.02em}
+.guia span{margin:10px 0 24px;font-size:17px;font-weight:500;line-height:1.5;letter-spacing:0;color:var(--gris)}
+.guia::after{content:"Abrir la guía  →";margin-top:auto;font-size:17px;letter-spacing:0;color:var(--acento)}
+.guia:hover{box-shadow:inset 0 0 0 2px var(--tono)}
+
+/* Página de inicio */
+.lobby .portada img{width:clamp(130px,24vw,260px);height:auto;border-radius:50%}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+
+@media(min-width:760px){
+.portada .in{grid-template-columns:1fr 1fr;gap:56px}
+.lobby .portada .in,.sigue .in{grid-template-columns:auto 1fr;gap:56px}
+.mensaje{grid-template-columns:1fr 1.150fr;gap:52px}
+.perm{grid-template-columns:repeat(3,1fr)}
+.dos{grid-template-columns:1fr 1fr;gap:56px}
+.fichas{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}}
+@media(max-width:759px){
+.portada .btn,.sigue .btn,.dos .btn,.todas{width:100%}
+.barra .in{flex-wrap:wrap;gap:8px}.barra .yo{gap:8px}.barra img{width:36px;height:36px}
+.barra .yo i{display:none}.barra .btn i{display:none}.barra .btn{padding-inline:14px}
+.barra::after{content:"Trucos · Productividad · Automatización";display:block;margin-top:6px;font-size:14px;line-height:1.3;color:var(--gris)}
+html{scroll-padding-top:104px}
+.ruta a{flex-direction:column;align-items:flex-start;gap:8px;font-size:15px;padding:16px 8px 16px 0}.num{width:30px;height:30px;font-size:15px}
+.paso .cab{gap:14px}.paso .cab .num{width:42px;height:42px;font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.barra u{text-decoration:none;display:inline-block}.barra u::first-letter{text-transform:none}
+@media(max-width:759px){.barra u::first-letter{text-transform:uppercase}}
+.texto ol{gap:10px;margin:0 0 12px}.texto li{padding-left:38px}.texto li::before{width:26px;height:26px;font-size:13px}
+.elige+.btn{margin-top:18px}
+.solo{max-width:640px;margin-top:24px}
+.res.junto div{padding:11px 0}
+.par{gap:28px 48px}
+@media(min-width:760px){.par{grid-template-columns:1fr 1fr}}
+.urge{background:var(--marca);border-radius:22px;padding:clamp(24px,4vw,44px)}
+.urge h2{margin-bottom:24px}.urge ol>li::before{background:var(--tinta);color:var(--fondo)}
+.urge a{color:var(--tinta)}.urge p{margin-top:24px}
+
+/* Imágenes y clips */
+.clip{margin:0;justify-self:center;width:100%}
+.clip video,.clip img{display:block;width:100%;height:auto;border-radius:18px;background:#111;cursor:pointer}
+.clip.alto{max-width:270px}.clip.alto video{border-radius:28px;border:5px solid #18181a}
+.clip figcaption{margin-top:12px;font-size:15px;line-height:1.45;color:var(--gris)}
+.conclip{display:grid;gap:34px;align-items:center}
+.res .clip figcaption{margin-top:14px}
+.reel{display:block;justify-self:center;width:190px;text-align:center;font-size:16px;line-height:1.3}
+.reel img{display:block;width:100%;height:auto;border-radius:16px;margin-bottom:12px}
+@media(min-width:760px){.conclip{grid-template-columns:1.25fr 1fr;gap:64px}.dos.conreel{grid-template-columns:190px 1fr 1fr;gap:44px}}
+/* Plantilla con huecos y frases para viajar */
+.texto i{font-style:normal;font-weight:700;background:var(--marca);border-radius:4px;padding:1px 3px}
+.lema{margin:0 0 30px;padding:clamp(24px,4vw,40px);border-radius:22px;background:var(--suave);font-size:clamp(23px,3.500vw,32px);font-weight:800;line-height:1.25;letter-spacing:-.02em;max-width:none}
+.cita{font-weight:700;font-size:18px;line-height:1.4}
+.idiomas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.idiomas button{min-height:48px;padding:6px;font-size:16px;border:1px solid var(--linea);color:var(--tinta)}
+.idiomas button[aria-pressed=true]{background:var(--tono);border-color:var(--tono);color:var(--sobre)}
+.hoja{border:1px solid var(--linea);border-radius:20px;padding:20px clamp(16px,3vw,30px) 8px;scroll-margin-top:110px}
+.hoja[hidden]{display:none}.hoja h3{margin-bottom:12px}
+.hoja button{display:block;width:100%;padding:14px 0;text-align:start;border:0;border-top:1px solid var(--linea);border-radius:0;color:var(--tinta);line-height:1.4}
+.hoja small{display:block;font-size:15px;font-weight:500;color:var(--gris)}.hoja strong{display:block;margin-top:3px;font-size:20px;font-weight:800;line-height:1.45;overflow-wrap:anywhere}
+#grande{border:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#fff;color:#18181a}
+#grande[open]{display:grid;grid-template-rows:1fr auto;gap:20px;padding:28px 22px}
+#grande div{align-self:center;text-align:center}#grande strong{display:block;font-weight:800;font-size:clamp(38px,11vw,84px);line-height:1.3;overflow-wrap:anywhere}#grande p{margin:26px auto 0;color:#5b5b60;font-size:18px}
+#grande button{width:100%;background:#222225;color:#fff}
+.puntos{margin:0;padding-left:20px;display:grid;gap:10px;max-width:64ch}
+@media(min-width:760px){.idiomas{grid-template-columns:repeat(5,minmax(0,1fr))}.perm.dosdos{grid-template-columns:1fr 1fr}}
+/* Botón de reproducir: solo se ve con el clip parado */
+.marco{position:relative;display:block}
+.marco.parado::after{content:"";position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;pointer-events:none;background:#b84a1b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.500v11l9-5.500z' fill='%23fff'/%3E%3C/svg%3E") center/34px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+/* Peticiones largas, precios y las diez palabras */
+pre.texto{margin:0;max-height:320px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:500 15px/1.55 Manrope,sans-serif}
+.precios{width:100%;max-width:640px;border-collapse:collapse}.precios th,.precios td{padding:14px 0;border-bottom:1px solid var(--linea);text-align:start}.precios th{font-weight:700}.precios td{text-align:end;white-space:nowrap}
+.vs{display:grid;gap:12px;max-width:760px}.vs div{padding:18px 22px;border-radius:18px;background:var(--suave)}.vs p{margin:0}.vs s{color:var(--gris)}
+.diez{display:grid;gap:12px}.diez>div{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:18px 20px;border-radius:18px;background:var(--suave)}.diez i{font-style:normal;font-weight:800;font-size:26px;line-height:1.2;color:var(--tono)}.diez p{margin:2px 0 0;font-size:16px}
+@media(min-width:760px){.diez{grid-template-columns:1fr 1fr}}
+pre.texto{margin-bottom:20px}
