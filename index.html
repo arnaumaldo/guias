@@ -15,6 +15,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2318181a'/%3E%3Cpath d='M9 23 16 9l7 14M12 18h8' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="letra/letra.css">
 <link rel="stylesheet" href="estilo.css">
+<style>.guia[hidden]{display:none}</style>
 </head>
 <body class="lobby">
 <nav class="barra" aria-label="Principal"><div class="in"><a class="yo" href="./"><img src="arnau.jpg" alt="" width="40" height="40"><span><b>Arnau Maldo</b><i>Trucos · Productividad · Automatización</i></span></a><a class="btn seg" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Seguir</a></div></nav>
@@ -27,6 +28,10 @@
 <main class="banda" id="guias"><div class="in">
 <h2>¿Qué quieres resolver?</h2>
 <div class="fichas">
+<a class="guia" href="cohete/" data-desde="2027-01-01T17:00:00+01:00" hidden>Pon lo que quieras en una escena de cine<span>La escena del cohete, lista para tu coche, tu casa o un dragón</span></a>
+<a class="guia" href="candado/" data-desde="2026-12-31T12:00:00+01:00" hidden>¿Y si te roban el móvil?<span>Activa la protección antirrobo en iPhone y Android antes de que te haga falta</span></a>
+<a class="guia" href="tesoro/" data-desde="2026-12-30T12:00:00+01:00" hidden>¿Tienes algo de valor en el cajón?<span>Haz una foto y revisa con tu IA qué merece la pena</span></a>
+<a class="guia" href="widget/" data-desde="2026-12-29T20:30:00+01:00" hidden>Crea tu propio widget<span>Una plantilla para copiar y cómo ponerlo en tu pantalla</span></a>
 <a class="guia" href="viaje/">Tus auriculares, de traductor<span>Y seis frases en diez idiomas para salir de un apuro</span></a>
 <a class="guia" href="trampa/">¿Este correo es una estafa?<span>Descubre las cinco trampas con tu IA, sin pulsar nada</span></a>
 <a class="guia" href="facturas/">¿Qué fugas tienen tus facturas?<span>Encuentra cobros repetidos, sumas mal hechas y subidas</span></a>
@@ -38,5 +43,6 @@
 <div><h2>Sígueme y no te pierdas la próxima</h2><p>En Instagram publico cada guía nueva, con un vídeo corto que la explica. Todas gratis.</p>
 <a class="btn" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Seguir a @arnaumaldo.ia</a></div>
 </div></section>
+<script>document.querySelectorAll('[data-desde]').forEach(function(f){if(Date.now()>=Date.parse(f.dataset.desde))f.hidden=false})</script>
 </body>
 </html>
