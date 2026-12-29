@@ -190,3 +190,4 @@ pre.texto{margin-bottom:20px}
 .capturas{display:grid;gap:28px;margin-top:20px;align-items:start}
 @media(min-width:760px){.capturas{grid-template-columns:repeat(2,minmax(0,460px));gap:36px}}
 .captura img{padding:12px;box-sizing:border-box}
+.captura.negra img{background:#0c0c0c;border-color:#0c0c0c;padding:16px}
