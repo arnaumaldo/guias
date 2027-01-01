@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinco skills gratis para tu Claude</title>
+<meta name="description" content="Los cinco enlaces, cómo añadirlas y qué pedirle a cada una, paso a paso.">
+<link rel="canonical" href="https://arnaumaldo.github.io/guias/podio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cinco skills gratis para tu Claude">
+<meta property="og:description" content="Los cinco enlaces, cómo añadirlas y qué pedirle a cada una, paso a paso.">
+<meta property="og:url" content="https://arnaumaldo.github.io/guias/podio/">
+<meta property="og:image" content="https://arnaumaldo.github.io/guias/podio/vista.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2318181a'/%3E%3Cpath d='M9 23 16 9l7 14M12 18h8' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../letra/letra.css">
+<link rel="stylesheet" href="../estilo.css?v=2">
+<style>
+ol.podio{gap:0;margin-top:22px;max-width:760px;border-top:1px solid var(--linea)}
+.podio>li{display:flex;align-items:center;gap:18px;max-width:none;padding:18px 0;border-bottom:1px solid var(--linea)}.podio>li::before{display:none}
+.podio div{flex:1}.podio b{font-size:20px;line-height:1.3}.podio p{color:var(--gris);line-height:1.4}.podio .btn{min-height:48px;padding:8px 20px;font-size:16px}
+.pruebas{display:grid;gap:52px}.pruebas h3{display:flex;align-items:center;gap:14px;margin-bottom:12px;font-size:26px}.pruebas .nota{margin-top:16px}
+.texto p{overflow-wrap:anywhere}.texto .cmd{font:500 15px/1.5 Consolas,Menlo,monospace;font-variant-ligatures:none}details .orden{margin-top:20px}
+@media(max-width:759px){.podio>li{gap:12px}.podio .btn{padding:8px 14px}}
+</style>
+</head>
+<body>
+<nav class="barra" aria-label="Principal"><div class="in"><a class="yo" href="../"><img src="../arnau.jpg?v=3" alt="" width="40" height="40"><span><b>Arnau Maldo</b><i>Trucos · Agentes · Automatizaciones</i></span></a><a class="btn" href="../"><span><i>Todas las </i><u>guías</u></span></a><a class="btn seg" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Seguir</a></div></nav>
+<header class="banda portada"><div class="in">
+<div><h1>Cinco skills gratis <em>para tu Claude</em></h1>
+<p>Los cinco enlaces del vídeo, <mark>cómo añadirlas</mark> y qué pedirle a cada una.</p>
+<div class="acciones"><a class="btn lleno" href="#enlaces">Ver los cinco enlaces</a><a class="btn" href="#anade">Cómo se añaden</a></div>
+<small><b>Se hace</b> en un ordenador con Windows, Mac o Linux.</small></div>
+<img class="objeto" src="objeto.jpg" alt="" width="900" height="800">
+</div></header>
+<section class="banda" id="enlaces"><div class="in"><h2>Los cinco enlaces</h2><ol class="podio">
+<li><span class="num">1</span><div><b>Find Skills</b><p>Busca la skill que necesitas y te pregunta antes de instalarla.</p></div><a class="btn" href="https://skills.sh/vercel-labs/skills/find-skills" target="_blank" rel="noopener" aria-label="Abrir Find Skills">Abrir</a></li>
+<li><span class="num">2</span><div><b>Agent Browser</b><p>Abre el navegador, hace clic y rellena formularios.</p></div><a class="btn" href="https://skills.sh/vercel-labs/agent-browser/agent-browser" target="_blank" rel="noopener" aria-label="Abrir Agent Browser">Abrir</a></li>
+<li><span class="num">3</span><div><b>Hyperframes</b><p>Monta vídeos a partir de una descripción, con subtítulos.</p></div><a class="btn" href="https://skills.sh/heygen-com/hyperframes/hyperframes" target="_blank" rel="noopener" aria-label="Abrir Hyperframes">Abrir</a></li>
+<li><span class="num">4</span><div><b>Grill Me</b><p>Te hace preguntas hasta tener clara tu idea.</p></div><a class="btn" href="https://skills.sh/mattpocock/skills/grill-me" target="_blank" rel="noopener" aria-label="Abrir Grill Me">Abrir</a></li>
+<li><span class="num">5</span><div><b>Frontend Design</b><p>Da a tus webs un diseño propio.</p></div><a class="btn" href="https://skills.sh/anthropics/skills/frontend-design" target="_blank" rel="noopener" aria-label="Abrir Frontend Design">Abrir</a></li>
+</ol><p class="nota">Una skill es una carpeta de instrucciones: le enseña a Claude a hacer bien una tarea concreta.</p></div></section>
+<nav class="ruta" aria-label="Los tres pasos"><div class="in">
+<a href="#prepara"><span class="num">1</span><b>Prepáralo</b></a><a href="#anade"><span class="num">2</span><b>Añádelas</b></a><a href="#prueba"><span class="num">3</span><b>Pruébalas</b></a>
+</div></nav>
+<main>
+<section class="banda paso" id="prepara"><div class="in">
+<div class="cab"><span class="num">1</span><div><h2>Prepara el ordenador</h2><p>Solo se hace una vez.</p></div></div>
+<ol>
+<li><b>Claude Code.</b> Es la parte de Claude que trabaja en tu ordenador. Está en la pestaña <b>Code</b> de la aplicación de escritorio y necesita un plan de pago. <a href="https://claude.com/download" target="_blank" rel="noopener">Descargar Claude</a></li>
+<li><b>Node.js.</b> Es gratis y hace falta para añadir las skills. Elige la versión que pone <b>LTS</b>. <a href="https://nodejs.org" target="_blank" rel="noopener">Descargar Node.js</a></li>
+<li><b>FFmpeg, solo para Hyperframes.</b> También es gratis. Si te falta, pídele a Claude que te ayude a instalarlo.</li>
+</ol>
+<p class="nota">Las skills son gratis. Lo que Claude haga con ellas gasta de tu plan.</p>
+<a class="sig" href="#anade">Listo, ¿cómo las añado?</a>
+</div></section>
+
+<section class="banda paso" id="anade"><div class="in">
+<div class="cab"><span class="num">2</span><div><h2>Pídele a Claude que las añada</h2><p>Abre la pestaña Code, elige una carpeta y pega este mensaje.</p></div></div>
+<div class="orden solo"><b>Añadir las cinco</b>
+<div class="texto" id="todas"><p>Quiero añadir estas cinco skills a Claude Code, para todos mis proyectos. Antes de instalar nada, comprueba que tengo Node.js 22.20 o superior, explícame en pocas palabras qué hace cada una y espera a que te diga cuáles quiero. Después, usa solo los comandos de las que elija:</p><p class=cmd>npx skills add vercel-labs/skills --skill find-skills -g -a claude-code</p><p class=cmd>npx skills add vercel-labs/agent-browser --skill agent-browser -g -a claude-code</p><p class=cmd>npm install -g agent-browser</p><p class=cmd>agent-browser install</p><p class=cmd>npx skills add heygen-com/hyperframes --skill hyperframes -g -a claude-code</p><p class=cmd>npx skills add mattpocock/skills --skill grill-me --skill grilling -g -a claude-code</p><p class=cmd>npx skills add anthropics/skills --skill frontend-design -g -a claude-code</p><p>Al terminar, dime cuáles han quedado instaladas y si alguna ha fallado.</p></div>
+<button class="copiar lleno" data-de="todas" type="button" aria-live="polite">Copiar mensaje</button></div>
+<ol style="margin-top:36px">
+<li>Dile cuáles quieres. <b>No hace falta añadir las cinco</b>: empieza por la que vayas a usar.</li>
+<li>Claude te pedirá permiso para instalarlas. <mark>Lee cada aviso</mark> antes de aceptar.</li>
+<li>Cuando acabe, abre una <b>conversación nueva</b> para que las reconozca.</li>
+</ol>
+<div class="aviso" style="margin:44px 0 0"><p><b>Una skill da órdenes a tu Claude.</b> Añade solo las de autores en los que confíes y mira antes su página: skills.sh enseña el resultado de varias revisiones de seguridad. Find Skills, Agent Browser y Hyperframes tienen avisos en alguna de ellas.</p></div>
+<h3 class="sub" style="margin-bottom:18px">Otras formas</h3>
+<details><summary><span><b>Prefiero hacerlo yo en la terminal</b></span></summary><div><p>Pega los comandos de uno en uno y pulsa Intro. Si te pregunta algo, léelo antes de confirmar.</p>
+<div class="orden solo"><b>Find Skills</b>
+<div class="texto" id="c0"><p class=cmd>npx skills add vercel-labs/skills --skill find-skills -g -a claude-code</p></div>
+<button class="copiar lleno" data-de="c0" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>Agent Browser</b>
+<div class="texto" id="c1"><p class=cmd>npx skills add vercel-labs/agent-browser --skill agent-browser -g -a claude-code</p></div>
+<button class="copiar lleno" data-de="c1" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>El programa de Agent Browser</b>
+<div class="texto" id="c2"><p class=cmd>npm install -g agent-browser</p></div>
+<button class="copiar lleno" data-de="c2" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>El navegador que usa</b>
+<div class="texto" id="c3"><p class=cmd>agent-browser install</p></div>
+<button class="copiar lleno" data-de="c3" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>Hyperframes</b>
+<div class="texto" id="c4"><p class=cmd>npx skills add heygen-com/hyperframes --skill hyperframes -g -a claude-code</p></div>
+<button class="copiar lleno" data-de="c4" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>Grill Me y su compañera</b>
+<div class="texto" id="c5"><p class=cmd>npx skills add mattpocock/skills --skill grill-me --skill grilling -g -a claude-code</p></div>
+<button class="copiar lleno" data-de="c5" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>Frontend Design</b>
+<div class="texto" id="c6"><p class=cmd>npx skills add anthropics/skills --skill frontend-design -g -a claude-code</p></div>
+<button class="copiar lleno" data-de="c6" type="button" aria-live="polite">Copiar</button></div>
+</div></details>
+<details><summary><span><b>Solo uso Claude en la web o en el móvil</b></span></summary><div><p>Las skills también funcionan ahí, incluso con el plan gratis, pero se añaden de otra manera: una a una, subiendo su carpeta en un ZIP. Agent Browser y Hyperframes están pensadas para el ordenador. <a href="https://support.claude.com/en/articles/12512180-use-skills-in-claude" target="_blank" rel="noopener">Ver cómo se hace</a>, en inglés.</p></div></details>
+<details><summary><span><b>Quiero quitar una</b></span></summary><div><p>Pídeselo a Claude con el nombre de la skill, o escribe esto en la terminal y elige cuál:</p>
+<div class="orden solo"><b>Quitar una skill</b>
+<div class="texto" id="quita"><p class=cmd>npx skills remove -g</p></div>
+<button class="copiar lleno" data-de="quita" type="button" aria-live="polite">Copiar</button></div>
+</div></details>
+<a class="sig" href="#prueba">Ya las tengo, ¿qué les pido?</a>
+</div></section>
+
+<section class="banda paso" id="prueba"><div class="in">
+<div class="cab"><span class="num">3</span><div><h2>Tu primera prueba con cada una</h2><p>Cambia lo que está entre corchetes.</p></div></div>
+<div class="pruebas">
+<div id="find"><h3><span class="num">1</span>Find Skills</h3><p>Creada por Vercel. <a href="https://skills.sh/vercel-labs/skills/find-skills" target="_blank" rel="noopener">Ver su página</a></p>
+<div class="orden solo"><b>Pídele esto</b>
+<div class="texto" id="pfind"><p>Busca una skill para <i>[lo que quieres hacer]</i>. Explícame qué hace, quién la ha creado y cuánta gente la usa. No instales nada sin preguntarme.</p></div>
+<button class="copiar lleno" data-de="pfind" type="button" aria-live="polite">Copiar</button></div></div>
+<div id="browser"><h3><span class="num">2</span>Agent Browser</h3><p>Creada por Vercel. <a href="https://skills.sh/vercel-labs/agent-browser/agent-browser" target="_blank" rel="noopener">Ver su página</a></p>
+<div class="orden solo"><b>Pídele esto</b>
+<div class="texto" id="pbrowser"><p>Usa agent-browser para abrir <i>[dirección de la web]</i> con la ventana a la vista. Rellena el formulario con estos datos: <i>[datos]</i>. Párate antes de enviarlo y enséñame cómo ha quedado.</p></div>
+<button class="copiar lleno" data-de="pbrowser" type="button" aria-live="polite">Copiar</button></div>
+<p class="nota">Empieza con una web sin importancia. No le des contraseñas ni datos del banco.</p></div>
+<div id="hyper"><h3><span class="num">3</span>Hyperframes</h3><p>Creada por HeyGen. <a href="https://skills.sh/heygen-com/hyperframes/hyperframes" target="_blank" rel="noopener">Ver su página</a></p>
+<div class="orden solo"><b>Pídele esto</b>
+<div class="texto" id="phyper"><p>Usa hyperframes para hacer un vídeo vertical de 15 segundos sobre <i>[tema]</i>, con textos animados y subtítulos. Enséñame una vista previa antes de crear el archivo final.</p></div>
+<button class="copiar lleno" data-de="phyper" type="button" aria-live="polite">Copiar</button></div>
+<p class="nota">Puede preguntarte si quieres enviar una nota de uso a sus creadores. Puedes decir que no.</p></div>
+<div id="grill"><h3><span class="num">4</span>Grill Me</h3><p>Creada por Matt Pocock. <a href="https://skills.sh/mattpocock/skills/grill-me" target="_blank" rel="noopener">Ver su página</a></p>
+<div class="orden solo"><b>Pídele esto</b>
+<div class="texto" id="pgrill"><p>/grill-me Quiero <i>[tu idea]</i>.</p></div>
+<button class="copiar lleno" data-de="pgrill" type="button" aria-live="polite">Copiar</button></div>
+<p class="nota">Esta se llama escribiendo <b>/grill-me</b>. Si te hace demasiadas preguntas a la vez, pídele que vaya de una en una.</p></div>
+<div id="front"><h3><span class="num">5</span>Frontend Design</h3><p>Creada por Anthropic, la empresa de Claude. <a href="https://skills.sh/anthropics/skills/frontend-design" target="_blank" rel="noopener">Ver su página</a></p>
+<div class="orden solo"><b>Pídele esto</b>
+<div class="texto" id="pfront"><p>Usa frontend-design para crear una página web de una sola pantalla para <i>[tu negocio o proyecto]</i>. Propónme primero dos estilos muy distintos y espera a que elija.</p></div>
+<button class="copiar lleno" data-de="pfront" type="button" aria-live="polite">Copiar</button></div></div>
+</div></div></section>
+</main>
+
+<section class="banda sigue"><div class="in">
+<img src="../arnau.jpg?v=3" alt="Arnau Maldo" width="200" height="200">
+<div><h2>Sígueme y <em>no te pierdas la próxima</em></h2><p>Trucos, agentes y automatizaciones que puedes usar hoy mismo. Cada vídeo, con su guía gratis.</p>
+<a class="btn" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><path d="M17.300 6.700h.01"/></svg>Seguir en Instagram</a><small>@arnaumaldo.ia</small></div>
+</div></section>
+
+<section class="banda"><div class="in">
+<h2>¿Te ha servido?</h2>
+<div class="dos conreel">
+<a class="reel" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener"><img src="reel.jpg" alt="Portada del vídeo" width="480" height="853" loading="lazy">Ver el vídeo</a>
+<div><h3>¿Cuál vas a probar primero?</h3><p id="dicho" role="status">Elige, te copio la frase y tú la terminas en los comentarios.</p>
+<div class="elige">
+<button type="button" aria-pressed="false" data-c="Yo empezaría por Find Skills, para...">Find Skills</button>
+<button type="button" aria-pressed="false" data-c="Yo empezaría por Agent Browser, para...">Agent Browser</button>
+<button type="button" aria-pressed="false" data-c="Yo empezaría por Hyperframes, para...">Hyperframes</button>
+<button type="button" aria-pressed="false" data-c="Yo empezaría por Grill Me, para...">Grill Me</button>
+<button type="button" aria-pressed="false" data-c="Yo empezaría por Frontend Design, para...">Frontend Design</button>
+</div>
+<a class="btn" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Contarlo en el vídeo</a></div>
+<div><h3>¿Conoces a alguien que use Claude?</h3><p>Envíale el vídeo.</p>
+<a class="btn" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Enviarle el vídeo</a></div>
+</div></div></section>
+<div style="border-top:1px solid var(--linea)"></div>
+<section class="banda"><div class="in"><h2>Sigue con otra guía</h2><div class="fichas" id="otras">
+<a class="guia" href="../trampa/"><img src="../trampa/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Este correo es una estafa?</b><span>Descubre las cinco trampas con tu IA, sin pulsar nada</span></a>
+<a class="guia" href="../facturas/"><img src="../facturas/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Qué fugas tienen tus facturas?</b><span>Encuentra cobros repetidos, sumas mal hechas y subidas</span></a>
+<a class="guia" href="../pc-lento/"><img src="../pc-lento/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Quién frena tu PC?</b><span>Encuentra la causa y arréglala sin formatear</span></a>
+</div><a class="btn lleno todas" href="../">Ver todas las guías</a></div></section>
+
+<script src="../guia.js?v=2"></script>
+<script src="../seguir.js?v=3"></script>
+</body>
+</html>
