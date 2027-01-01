@@ -21,6 +21,6 @@ for(const v of C){V.observe(v);const m=v.parentNode;if(quieto)m.classList.add('p
 v.tabIndex=0;v.addEventListener('click',toca);v.addEventListener('keydown',e=>{if(e.key==' '||e.key=='Enter'){e.preventDefault();toca()}})}
 const o=document.getElementById('otras'),yo=location.pathname.split('/').filter(x=>x&&x!='index.html').pop()+'/';
 if(o&&location.protocol!='file:')fetch('../').then(r=>r.ok?r.text():'').then(t=>{
-  const g=[...new DOMParser().parseFromString(t,'text/html').querySelectorAll('.guia')].filter(a=>a.getAttribute('href')!=yo).slice(0,3);
-  if(g.length)o.replaceChildren(...g.map(a=>{const c=document.importNode(a,true);c.setAttribute('href','../'+a.getAttribute('href'));return c}))}).catch(()=>{});
+  const g=[...new DOMParser().parseFromString(t,'text/html').querySelectorAll('.guia')].filter(a=>a.getAttribute('href')!=yo&&!(Date.parse(a.dataset.desde)>Date.now())).slice(0,3);
+  if(g.length)o.replaceChildren(...g.map(a=>{const c=document.importNode(a,true);c.hidden=false;c.setAttribute('href','../'+a.getAttribute('href'));const m=c.querySelector('img');if(m)m.setAttribute('src','../'+m.getAttribute('src'));return c}))}).catch(()=>{});
 }

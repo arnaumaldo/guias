@@ -131,7 +131,7 @@ details>div{padding:6px 22px 26px}
 .portada .btn,.sigue .btn,.dos .btn,.todas{width:100%}
 .barra .in{flex-wrap:wrap;gap:8px}.barra .yo{gap:8px}.barra img{width:36px;height:36px}
 .barra .yo i{display:none}.barra .btn i{display:none}.barra .btn{padding-inline:14px}
-.barra::after{content:"Trucos · Productividad · Automatización";display:block;margin-top:6px;font-size:14px;line-height:1.3;color:var(--gris)}
+.barra::after{content:"Trucos · Agentes · Automatizaciones";display:block;margin-top:6px;font-size:14px;line-height:1.3;color:var(--gris)}
 html{scroll-padding-top:104px}
 .ruta a{flex-direction:column;align-items:flex-start;gap:8px;font-size:15px;padding:16px 8px 16px 0}.num{width:30px;height:30px;font-size:15px}
 .paso .cab{gap:14px}.paso .cab .num{width:42px;height:42px;font-size:20px}}
@@ -191,3 +191,35 @@ pre.texto{margin-bottom:20px}
 @media(min-width:760px){.capturas{grid-template-columns:repeat(2,minmax(0,460px));gap:36px}}
 .captura img{padding:12px;box-sizing:border-box}
 .captura.negra img{background:#0c0c0c;border-color:#0c0c0c;padding:16px}
+
+/* Estudio: misma luz y mismos colores que las portadas de los reels */
+:root{--estudio:radial-gradient(120% 130% at 20% 0,#403b3a 0,#322e2d 45%,#211e1d 100%);--naranja:#ff6a2c}
+.portada,.sigue,.avisa{background:var(--estudio);color:#f6f5f3}
+.portada h1 em,.sigue h2 em,.avisa em{font-style:normal;color:var(--naranja)}
+.portada p,.sigue p{color:#d9d6d3}.portada small,.sigue small{color:#c4c0bd}.portada small a{color:#ffa57c}
+.portada mark{background:none;color:#fff;font-weight:700;padding:0;margin:0}
+.portada .lleno,.barra .seg,.sigue .btn,.avisa .btn{background:var(--naranja);border-color:var(--naranja);color:#1b0d05}
+.portada .btn:not(.lleno){border-color:#96908d;color:#fff}
+.portada :focus-visible,.sigue :focus-visible,.avisa :focus-visible{outline-color:#fff}
+.objeto{display:block;width:100%;height:auto}
+.objeto:not(.foto){-webkit-mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 14%,#000 84%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 16%,#000 84%,transparent),linear-gradient(transparent,#000 14%,#000 84%,transparent);mask-composite:intersect}
+.objeto.foto{border-radius:22px}
+.adelanto{padding-block:clamp(32px,4vw,52px)}.adelanto .res{background:none;box-shadow:none;padding:0}.adelanto figure{max-width:520px;justify-self:start}
+.fichas .guia{padding:0 0 24px;overflow:hidden}
+.guia img{display:block;width:100%;height:auto;aspect-ratio:9/7;object-fit:cover;background:#322e2d}
+.guia>b{padding:20px 24px 0}.guia>span,.guia::after{padding-inline:24px}
+.yosoy{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:18px;font-weight:700}
+.lobby .portada .yosoy img{width:76px;height:76px}.lobby .portada .objeto{width:100%;border-radius:0}
+.sigue img{width:96px}.sigue small{display:block;margin-top:12px;font-size:16px}
+/* Aviso para seguir: una tarjeta abajo que no tapa la guía */
+.avisa{position:fixed;z-index:9;right:20px;bottom:20px;width:min(390px,calc(100vw - 24px));padding:22px;border-radius:22px;border:1px solid #5a5452;box-shadow:0 18px 60px rgba(0,0,0,.45);animation:sube .35s ease-out}
+.avisa .cab{display:flex;align-items:center;gap:14px;padding-right:40px}.avisa .cab img{flex:none;width:56px;height:56px;border-radius:50%}
+.avisa b{display:block;font-size:21px;line-height:1.2;letter-spacing:-.02em}
+.avisa p{margin:14px 0 18px;font-size:16.500px;line-height:1.45;color:#d9d6d3}
+.avisa .btn{width:100%}.avisa .ya{width:100%;min-height:44px;margin-top:6px;padding:6px;border:0;color:#d9d6d3;font-size:16px;font-weight:600}
+.avisa .cierra{position:absolute;top:10px;right:10px;width:44px;min-height:44px;padding:0;border:0;color:#fff;font-size:28px;font-weight:500;line-height:1}
+@keyframes sube{from{transform:translateY(24px);opacity:0}}
+@media(min-width:760px){.lobby .portada .in{grid-template-columns:1.100fr 1fr}.adelanto:not(.conclase) .res{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 36px}.adelanto .res h3,.adelanto .res small{grid-column:1/-1}.adelanto:not(.conclase) .res div{border:0}}
+@media(max-width:759px){.portada .in{gap:20px}.objeto:not(.foto){max-width:340px;justify-self:center}.avisa{right:12px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){.avisa{animation:none}}
+@media print{.avisa{display:none}}
