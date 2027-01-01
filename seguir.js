@@ -10,7 +10,7 @@ function saca(){
   if(hecho||visible()||document.querySelector('dialog[open]'))return;
   hecho=true;removeEventListener('scroll',mira);
   a=document.createElement('aside');a.className='avisa';a.setAttribute('aria-label','Seguir en Instagram');
-  a.innerHTML=`<button class="cierra" type="button" aria-label="Cerrar">×</button><div class="cab"><img src="${base}arnau.jpg?v=2" alt="" width="56" height="56"><b>${casa?'¿Te gustan?':'¿Te está sirviendo?'} <em>Sígueme</em></b></div><p>${casa?'Publico más trucos en Instagram, cada uno con su guía gratis.':'Publico más trucos como este en Instagram, cada uno con su guía gratis.'}</p><a class="btn" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Seguir en Instagram</a><button class="ya" type="button">Ya te sigo</button>`;
+  a.innerHTML=`<button class="cierra" type="button" aria-label="Cerrar">×</button><div class="cab"><img src="${base}arnau.jpg?v=3" alt="" width="56" height="56"><b>${casa?'¿Te gustan?':'¿Te está sirviendo?'} <em>Sígueme</em></b></div><p>${casa?'Publico más trucos en Instagram, cada uno con su guía gratis.':'Publico más trucos como este en Instagram, cada uno con su guía gratis.'}</p><a class="btn" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Seguir en Instagram</a><button class="ya" type="button">Ya te sigo</button>`;
   a.querySelector('.cierra').onclick=()=>fuera(Date.now()+6048e5);
   a.querySelector('.ya').onclick=()=>fuera(SIEMPRE);
   a.querySelector('.btn').onclick=()=>setTimeout(()=>fuera(SIEMPRE),300);
