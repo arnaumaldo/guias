@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Haz que Claude te dure más</title>
+<meta name="description" content="Ponytail, Graphify y Ollama: qué hace cada una, cómo se instala y cómo se quita.">
+<link rel="canonical" href="https://arnaumaldo.github.io/guias/ahorro/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Haz que Claude te dure más">
+<meta property="og:description" content="Ponytail, Graphify y Ollama: qué hace cada una, cómo se instala y cómo se quita.">
+<meta property="og:url" content="https://arnaumaldo.github.io/guias/ahorro/">
+<meta property="og:image" content="https://arnaumaldo.github.io/guias/ahorro/vista.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2318181a'/%3E%3Cpath d='M9 23 16 9l7 14M12 18h8' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../letra/letra.css">
+<link rel="stylesheet" href="../estilo.css?v=2">
+<style>
+.niveles{list-style:none;margin:0;padding:0;max-width:760px;border-top:1px solid var(--linea)}
+.niveles li{display:grid;grid-template-columns:190px 1fr;gap:6px 24px;max-width:none;margin:0;padding:18px 0;border-bottom:1px solid var(--linea)}.niveles li::before{display:none}
+.niveles b{font-size:20px;line-height:1.3}.niveles p{margin:0;color:var(--gris);line-height:1.45}
+details p b{white-space:nowrap}ol.cont{margin-top:36px}.nota+details{margin-top:24px}
+@media(max-width:759px){.niveles li{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav class="barra" aria-label="Principal"><div class="in"><a class="yo" href="../"><img src="../arnau.jpg?v=3" alt="" width="40" height="40"><span><b>Arnau Maldo</b><i>Trucos · Agentes · Automatizaciones</i></span></a><a class="btn" href="../"><span><i>Todas las </i><u>guías</u></span></a><a class="btn seg" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Seguir</a></div></nav>
+<header class="banda portada"><div class="in">
+<div><h1>Haz que Claude <em>te dure más</em></h1>
+<p>Las tres herramientas del vídeo, <mark>con los comandos para copiar</mark> y cómo quitarlas si no te convencen.</p>
+<div class="acciones"><a class="btn lleno" href="#ponytail">Empezar por la más fácil</a></div>
+<small><b>Necesitas</b> un ordenador con Claude Code, que va con plan de pago. Las tres herramientas son gratis.</small></div>
+<img class="objeto" src="objeto.jpg" alt="" width="900" height="800">
+</div></header>
+<nav class="ruta" aria-label="Las tres herramientas"><div class="in">
+<a href="#ponytail"><span class="num">1</span><b>Ponytail</b></a><a href="#graphify"><span class="num">2</span><b>Graphify</b></a><a href="#ollama"><span class="num">3</span><b>Ollama</b></a>
+</div></nav>
+<main>
+<section class="banda paso" id="ponytail"><div class="in">
+<div class="cab"><span class="num">1</span><div><h2>Ponytail: que no escriba de más</h2><p>Le enseña a Claude a resolverlo con el menor código posible.</p></div></div>
+<ol>
+<li>Instala <b>Node.js</b> si no lo tienes. Elige la versión que pone <b>LTS</b>. <a href="https://nodejs.org" target="_blank" rel="noopener">Descargar Node.js</a></li>
+<li>Abre Claude Code y pega estos dos mensajes, <mark>primero uno y después el otro</mark>:</li>
+</ol>
+<div class="orden solo"><b>Primer mensaje</b>
+<div class="texto" id="p1"><p class=cmd>/plugin marketplace add DietrichGebert/ponytail</p></div>
+<button class="copiar lleno" data-de="p1" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>Segundo mensaje</b>
+<div class="texto" id="p2"><p class=cmd>/plugin install ponytail@ponytail</p></div>
+<button class="copiar lleno" data-de="p2" type="button" aria-live="polite">Copiar</button></div>
+<ol class="cont" style="counter-reset:n 2">
+<li>Abre una <b>sesión nueva</b>. Ya está: trabaja solo.</li>
+</ol>
+<h3 class="sub" style="margin-bottom:18px">Cuánto quieres que apriete</h3>
+<ul class="niveles">
+<li><b>/ponytail lite</b><p>El más suave.</p></li>
+<li><b>/ponytail full</b><p>El normal, el que viene puesto.</p></li>
+<li><b>/ponytail ultra</b><p>El más estricto. Para cuando quieras lo mínimo.</p></li>
+<li><b>/ponytail off</b><p>Lo apaga.</p></li>
+</ul>
+<p class="nota">Escribe <b>/ponytail-review</b> para que revise lo que acabas de cambiar y te diga qué sobra.</p>
+<details><summary><span><b>¿Cuánto ahorra?</b></span></summary><div><p>Depende del trabajo. En una prueba de JetBrains escribió un 15 % menos de código y costó un 10 % menos. <a href="https://blog.jetbrains.com/ai/2026/07/ponytail-skill-claude-tested/" target="_blank" rel="noopener">Ver la prueba</a>, en inglés.</p></div></details>
+<details><summary><span><b>Quiero quitarlo</b></span></summary><div><p>Escribe <b>/plugin</b> en Claude Code, busca Ponytail entre los instalados y desinstálalo.</p></div></details>
+<p class="nota"><a href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener">Página oficial de Ponytail</a></p>
+<a class="sig" href="#graphify">Listo, vamos con el mapa</a>
+</div></section>
+
+<section class="banda paso" id="graphify"><div class="in">
+<div class="cab"><span class="num">2</span><div><h2>Graphify: dale un mapa</h2><p>Claude busca en el mapa de tu proyecto en vez de releer los archivos.</p></div></div>
+<ol>
+<li>Abre la <b>terminal</b> de tu ordenador. En Windows, busca «Terminal» en el menú Inicio. Instala <b>uv</b>, el programa que pone Graphify en marcha:</li>
+</ol>
+<div class="orden solo"><b>En Windows</b>
+<div class="texto" id="g1"><p class=cmd>winget install astral-sh.uv</p></div>
+<button class="copiar lleno" data-de="g1" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>En Mac, con Homebrew</b>
+<div class="texto" id="g2"><p class=cmd>brew install uv</p></div>
+<button class="copiar lleno" data-de="g2" type="button" aria-live="polite">Copiar</button></div>
+<ol class="cont" style="counter-reset:n 1">
+<li>Cierra la terminal, ábrela otra vez y pega estas líneas <b>de una en una</b>:</li>
+</ol>
+<div class="orden solo"><b>Instalar Graphify</b>
+<div class="texto" id="g3"><p class=cmd>uv tool install graphifyy</p></div>
+<button class="copiar lleno" data-de="g3" type="button" aria-live="polite">Copiar</button></div>
+<div class="orden solo"><b>Conectarlo con Claude</b>
+<div class="texto" id="g4"><p class=cmd>graphify install</p></div>
+<button class="copiar lleno" data-de="g4" type="button" aria-live="polite">Copiar</button></div>
+<div class="aviso" style="margin:36px 0 0"><p><b>Se escribe «graphifyy», con dos íes griegas.</b> Es el nombre del paquete oficial. Los que se parecen no son suyos.</p></div>
+<ol class="cont" style="counter-reset:n 2">
+<li>Abre Claude Code <b>en la carpeta de tu proyecto</b> y pide el mapa:</li>
+</ol>
+<div class="orden solo"><b>Hacer el mapa</b>
+<div class="texto" id="g5"><p class=cmd>/graphify .</p></div>
+<button class="copiar lleno" data-de="g5" type="button" aria-live="polite">Copiar</button></div>
+<ol class="cont" style="counter-reset:n 3">
+<li>Para que Claude lo mire siempre antes de buscar, abre la terminal en esa carpeta y pega esto:</li>
+</ol>
+<div class="orden solo"><b>Usar siempre el mapa</b>
+<div class="texto" id="g6"><p class=cmd>graphify claude install</p></div>
+<button class="copiar lleno" data-de="g6" type="button" aria-live="polite">Copiar</button></div>
+<p class="nota"><b>Hacer el mapa gasta tokens la primera vez.</b> Compensa en proyectos grandes que abres a menudo, no en una carpeta con cuatro archivos.</p>
+<details><summary><span><b>He cambiado cosas en el proyecto</b></span></summary><div><p>Pon el mapa al día desde Claude Code:</p><div class="orden solo"><b>Actualizar el mapa</b>
+<div class="texto" id="g7"><p class=cmd>/graphify . --update</p></div>
+<button class="copiar lleno" data-de="g7" type="button" aria-live="polite">Copiar</button></div>
+</div></details>
+<details><summary><span><b>¿Qué archivos me crea?</b></span></summary><div><p>Una carpeta llamada <b>graphify-out</b>. Dentro está <b>graph.html</b>: ábrelo y verás el mapa en el navegador. El último paso también añade unas líneas al archivo CLAUDE.md de tu proyecto.</p></div></details>
+<details><summary><span><b>¿Sale algo de mi ordenador?</b></span></summary><div><p>El código se analiza en tu ordenador. Los documentos, los PDF y las imágenes sí los lee el modelo de IA, igual que cuando se los pasas a Claude.</p></div></details>
+<details><summary><span><b>Quiero quitarlo</b></span></summary><div><p>Pega esto en la terminal, dentro de la carpeta del proyecto:</p><div class="orden solo"><b>Quitar Graphify</b>
+<div class="texto" id="g8"><p class=cmd>graphify uninstall</p></div>
+<button class="copiar lleno" data-de="g8" type="button" aria-live="polite">Copiar</button></div>
+</div></details>
+<p class="nota"><a href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener">Página oficial de Graphify</a></p>
+<a class="sig" href="#ollama">Hecho, falta el plan B</a>
+</div></section>
+
+<section class="banda paso" id="ollama"><div class="in">
+<div class="cab"><span class="num">3</span><div><h2>Ollama: sigue cuando se acabe</h2><p>Usa Claude Code con una IA gratis que trabaja dentro de tu ordenador.</p></div></div>
+<ol>
+<li>Descarga <b>Ollama</b> e instálalo. <a href="https://ollama.com/download" target="_blank" rel="noopener">Descargar Ollama</a></li>
+<li>Cuando te quedes sin tokens, abre la terminal en la carpeta de tu proyecto y pega esto:</li>
+</ol>
+<div class="orden solo"><b>Abrir Claude Code con Ollama</b>
+<div class="texto" id="o1"><p class=cmd>ollama launch claude</p></div>
+<button class="copiar lleno" data-de="o1" type="button" aria-live="polite">Copiar</button></div>
+<ol class="cont" style="counter-reset:n 2">
+<li>Elige un modelo de la lista. <mark>Si su nombre lleva «cloud», trabaja en internet</mark>, no en tu ordenador.</li>
+<li>La primera vez tiene que descargarlo y ocupa varios gigas: déjalo preparado antes de necesitarlo.</li>
+<li>Escribe <b>/status</b> para comprobar qué modelo estás usando.</li>
+<li>Cuando vuelvas a tener tokens, cierra y abre Claude Code como siempre.</li>
+</ol>
+<div class="aviso" style="margin:36px 0 0"><p><b>No es Claude.</b> Es otra IA con la misma ventana: va más lenta y se equivoca más. Úsala para tareas sencillas y deja lo difícil para cuando vuelva Claude.</p></div>
+<div style="height:28px"></div>
+<details><summary><span><b>¿Me vale mi ordenador?</b></span></summary><div><p>Necesitas uno potente, con buena tarjeta gráfica o un Mac con bastante memoria. Empieza por un modelo pequeño. Si va muy lento, tu ordenador no puede con él.</p></div></details>
+<details><summary><span><b>Se olvida de lo que le digo</b></span></summary><div><p>Entra en los ajustes de Ollama y sube la longitud de contexto. Para Claude Code recomiendan 64k o más, aunque gasta más memoria.</p></div></details>
+<p class="nota"><a href="https://docs.ollama.com/integrations/claude-code" target="_blank" rel="noopener">Instrucciones oficiales de Ollama</a>, en inglés.</p>
+<h3 class="sub" style="margin-bottom:18px">Antes de instalar nada</h3>
+<p>Las tres son gratis y las hacen otras personas, no Claude. Pueden ejecutar cosas en tu ordenador: entra siempre desde los enlaces oficiales de esta guía y, si te piden un permiso que no entiendes, pregunta antes de aceptar.</p>
+<div class="orden solo"><b>Que Claude lo revise contigo</b>
+<div class="texto" id="dudas"><p>Quiero instalar esta herramienta: <i>[pega el enlace]</i>. Antes de instalar nada, mira su página oficial y explícame en español sencillo qué hace, qué archivos va a tocar, qué permisos necesita y cómo se quita. Después, espera a que te diga que sí.</p></div>
+<button class="copiar lleno" data-de="dudas" type="button" aria-live="polite">Copiar mensaje</button></div>
+<div style="height:28px"></div>
+<details><summary><span><b>¿Y si no uso Claude Code?</b></span></summary><div><p>Estas herramientas son para Claude Code, que necesita un plan de pago. Si usas Claude en la web o en el móvil, abre un chat nuevo cuando cambies de tema y junta varias preguntas en un solo mensaje: gasta menos.</p></div></details>
+</div></section>
+</main>
+
+<section class="banda sigue"><div class="in">
+<img src="../arnau.jpg?v=3" alt="Arnau Maldo" width="200" height="200">
+<div><h2>Sígueme y <em>no te pierdas la próxima</em></h2><p>Trucos, agentes y automatizaciones que puedes usar hoy mismo. Cada vídeo, con su guía gratis.</p>
+<a class="btn" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><path d="M17.300 6.700h.01"/></svg>Seguir en Instagram</a><small>@arnaumaldo.ia</small></div>
+</div></section>
+
+<section class="banda"><div class="in">
+<h2>¿Te ha servido?</h2>
+<div class="dos conreel">
+<a class="reel" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener"><img src="reel.jpg" alt="Portada del vídeo" width="480" height="853" loading="lazy">Ver el vídeo</a>
+<div><h3>¿Cuál instalas primero?</h3><p id="dicho" role="status">Elige, te copio la frase y tú la terminas en los comentarios.</p>
+<div class="elige">
+<button type="button" aria-pressed="false" data-c="Voy a empezar por Ponytail porque...">Ponytail</button>
+<button type="button" aria-pressed="false" data-c="Voy a empezar por Graphify porque...">Graphify</button>
+<button type="button" aria-pressed="false" data-c="Voy a empezar por Ollama porque...">Ollama</button>
+</div>
+<a class="btn" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Contarlo en el vídeo</a></div>
+<div><h3>¿Conoces a alguien que se quede sin tokens?</h3><p>Envíale el vídeo.</p>
+<a class="btn" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Enviarle el vídeo</a></div>
+</div></div></section>
+<div style="border-top:1px solid var(--linea)"></div>
+<section class="banda"><div class="in"><h2>Sigue con otra guía</h2><div class="fichas" id="otras">
+<a class="guia" href="../trampa/"><img src="../trampa/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Este correo es una estafa?</b><span>Descubre las cinco trampas con tu IA, sin pulsar nada</span></a>
+<a class="guia" href="../facturas/"><img src="../facturas/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Qué fugas tienen tus facturas?</b><span>Encuentra cobros repetidos, sumas mal hechas y subidas</span></a>
+<a class="guia" href="../pc-lento/"><img src="../pc-lento/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Quién frena tu PC?</b><span>Encuentra la causa y arréglala sin formatear</span></a>
+</div><a class="btn lleno todas" href="../">Ver todas las guías</a></div></section>
+
+<script src="../guia.js?v=2"></script>
+<script src="../seguir.js?v=3"></script>
+</body>
+</html>

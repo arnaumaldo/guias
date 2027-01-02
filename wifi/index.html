@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hackea tu propio wifi</title>
+<meta name="description" content="Qué pedirle a la IA para encontrar lo que frena tu wifi y ver quién está conectado, paso a paso.">
+<link rel="canonical" href="https://arnaumaldo.github.io/guias/wifi/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hackea tu propio wifi">
+<meta property="og:description" content="Qué pedirle a la IA para encontrar lo que frena tu wifi y ver quién está conectado, paso a paso.">
+<meta property="og:url" content="https://arnaumaldo.github.io/guias/wifi/">
+<meta property="og:image" content="https://arnaumaldo.github.io/guias/wifi/vista.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2318181a'/%3E%3Cpath d='M9 23 16 9l7 14M12 18h8' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../letra/letra.css">
+<link rel="stylesheet" href="../estilo.css?v=2">
+<style>.texto p{overflow-wrap:anywhere}</style>
+<style>.ruta .in{grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:760px){.ruta .in{grid-template-columns:repeat(4,minmax(0,1fr))}}</style>
+</head>
+<body>
+<nav class="barra" aria-label="Principal"><div class="in"><a class="yo" href="../"><img src="../arnau.jpg?v=3" alt="" width="40" height="40"><span><b>Arnau Maldo</b><i>Trucos · Agentes · Automatizaciones</i></span></a><a class="btn" href="../"><span><i>Todas las </i><u>guías</u></span></a><a class="btn seg" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Seguir</a></div></nav>
+<header class="banda portada"><div class="in">
+<div><h1>Hackea <em>tu propio wifi</em></h1>
+<p>Los dos mensajes del vídeo para <mark>encontrar lo que lo frena</mark> y ver quién está conectado.</p>
+<div class="acciones"><a class="btn lleno" href="#busca">Ver el mensaje</a><a class="btn" href="#quienes">Quién está en mi wifi</a></div>
+<small><b>Se hace</b> en un ordenador conectado a tu wifi.</small></div>
+<img class="objeto" src="objeto.jpg" alt="" width="900" height="800">
+</div></header>
+<nav class="ruta" aria-label="Los cuatro pasos"><div class="in">
+<a href="#prepara"><span class="num">1</span><b>Prepáralo</b></a><a href="#busca"><span class="num">2</span><b>Busca el freno</b></a><a href="#arregla"><span class="num">3</span><b>Arréglalo</b></a><a href="#quienes"><span class="num">4</span><b>Mira quién hay</b></a>
+</div></nav>
+<main>
+<section class="banda paso" id="prepara"><div class="in">
+<div class="cab"><span class="num">1</span><div><h2>Prepara la IA</h2><p>Solo se hace una vez.</p></div></div>
+<ol>
+<li><b>Descarga Claude</b> en el ordenador y entra con tu cuenta. <a href="https://claude.com/download" target="_blank" rel="noopener">Descargar Claude</a></li>
+<li><b>Abre la pestaña Code.</b> Es Claude Code: la parte que trabaja dentro de tu ordenador. <mark>Necesita un plan de pago.</mark></li>
+<li><b>Elige Local</b> y una carpeta cualquiera, por ejemplo una vacía llamada «wifi».</li>
+<li><b>Pon el modo Manual.</b> Así te enseña cada cambio y espera a que lo aceptes.</li>
+</ol>
+<a class="sig" href="#busca">Listo, ¿qué le pido?</a>
+</div></section>
+<section class="banda paso" id="busca"><div class="in">
+<div class="cab"><span class="num">2</span><div><h2>Encuentra lo que lo frena</h2><p>Ponte con el portátil donde peor va el wifi y pega este mensaje.</p></div></div>
+<div class="orden solo"><b>Encuentra lo que frena mi wifi</b>
+<div class="texto" id="frena"><p>Quiero saber qué está frenando mi wifi. Tengo contratados <i>[300]</i> megas. Explícamelo todo en español sencillo.</p><p>Primero, solo mira, sin cambiar nada. Encuentra la dirección de mi router y dime cómo entrar en su página. Mide la velocidad de bajada, la de subida y el tiempo de respuesta. Comprueba a qué banda y canal estoy conectado, con cuánta señal, qué redes vecinas usan el mismo canal, si aparece la red rápida de 5 GHz de mi router y qué programas de este ordenador están usando internet.</p><p>Ayúdame a saber si el problema está en mi casa o en mi compañía. Si hace falta, pídeme que repita la prueba con el ordenador conectado al router por cable.</p><p>Después, dame una lista corta de causas, de la más probable a la menos, con la prueba de cada una y su arreglo. Si algo no lo puedes comprobar, dilo.</p><p>No cambies nada hasta que yo elija qué arreglar. Lo que haya que tocar en el router, explícamelo para hacerlo yo. Nunca me pidas contraseñas. Al terminar, vuelve a medir y enséñame el antes y el después.</p></div>
+<button class="copiar lleno" data-de="frena" type="button" aria-live="polite">Copiar mensaje</button></div>
+<ol style="margin-top:36px">
+<li>Cambia el número por <b>los megas que pagas</b>. Están en tu factura.</li>
+<li>Claude te pedirá permiso para hacer las pruebas. <mark>Lee cada aviso</mark> antes de aceptar.</li>
+<li><b>Haz la prueba del cable.</b> Conecta el ordenador al router y vuelve a medir. Si por cable va bien, el problema está en tu wifi. Si por cable también va lento, mira el paso 3.</li>
+</ol>
+<div class="aviso" style="margin:44px 0 0"><p><b>Solo ve los programas de ese ordenador.</b> Si otro aparato de casa está descargando, tendrás que mirarlo en él o en tu router.</p></div>
+<a class="sig" href="#arregla">Ya sé qué lo frena</a>
+</div></section>
+<section class="banda paso" id="arregla"><div class="in">
+<div class="cab"><span class="num">3</span><div><h2>Elige qué se arregla</h2><p>Empieza por lo que te haya salido y mide otra vez después de cada cambio.</p></div></div>
+<div class="aviso" style="margin:0 0 28px"><p><b>Antes de tocar el router, guarda una copia.</b> Entra en su página con la clave de la pegatina: escríbela tú ahí, nunca en el chat. Busca «Copia de seguridad», «Guardar configuración» o «Backup» y descarga el archivo. No lo compartas: puede llevar tus claves. Si tu router no tiene esa opción, haz una foto de cada ajuste.</p></div><details><summary><span><b>Hay un programa descargando</b></span></summary><div><p>Ciérralo o deja la descarga para la noche. Suelen ser copias en la nube, juegos que se actualizan o el propio sistema. Si no sabes qué es, pregúntaselo a Claude antes de cerrarlo.</p></div></details><details><summary><span><b>Estoy en el wifi lento</b></span></summary><div><p>Casi todos los routers tienen dos: <b>2,4 GHz</b>, que llega más lejos pero va más lento, y <b>5 GHz</b>, más rápido y de menor alcance. Si estás cerca del router, conéctate al de 5 GHz. Si estás lejos, puede que el lento te funcione mejor: mide los dos.</p></div></details><details><summary><span><b>El router del vecino usa mi canal</b></span></summary><div><p>Entra en la página de tu router y deja el canal en <b>automático</b>. Si ya lo está y sigue mal, prueba en 2,4 GHz con el <b>1</b>, el <b>6</b> o el <b>11</b>, que no se pisan entre ellos. La dirección y la clave para entrar suelen venir en la pegatina del router.</p></div></details><details><summary><span><b>Hay un ajuste apagado</b></span></summary><div><p>En la página de tu router, entra en la parte del wifi y mira dos cosas: que la red de <b>5 GHz</b> esté encendida y que <b>WMM</b> esté activado. WMM ordena el tráfico y, apagado, puede frenar tus aparatos. En algunos routers no aparece o no se puede tocar: entonces déjalo como está.</p></div></details><details><summary><span><b>Llega poca señal</b></span></summary><div><p>Pon el router en alto, a la vista y lejos de metales y del microondas. Si la habitación está muy lejos, un cable o un repetidor ayudarán más que cualquier ajuste.</p></div></details><details><summary><span><b>Por cable también va lento</b></span></summary><div><p>Apaga el router unos segundos, enciéndelo y repite la prueba por cable, sin nada más descargando. Comprueba que el cable y el ordenador admiten esa velocidad. Si sigue muy por debajo de lo que pagas, llama a tu compañía y dales las medidas.</p></div></details><p class="nota">Nada de esto te dará más megas de los que tienes contratados.</p><a class="sig" href="#quienes">Ahora, ¿quién está conectado?</a>
+</div></section>
+<section class="banda paso" id="quienes"><div class="in">
+<div class="cab"><span class="num">4</span><div><h2>Mira quién está en tu wifi</h2><p>Pega este segundo mensaje en la misma conversación.</p></div></div>
+<div class="orden solo"><b>Quién está conectado a mi wifi</b>
+<div class="texto" id="quien"><p>Quiero saber qué aparatos hay en mi red de casa. Solo mira: no cambies nada ni intentes entrar en ninguno. Te paso la lista de mi router: <i>[pega aquí la lista, o escribe «no la tengo»]</i>. Complétala con lo que veas desde este ordenador.</p><p>Haz una tabla con el nombre, la marca si se puede saber, y qué crees que es cada uno. Marca los que no reconozcas.</p><p>Avísame de que puede faltar alguno, y si no te he pasado la lista del router, explícame cómo encontrarla. Ayúdame a descartar uno a uno los desconocidos antes de pensar que es un intruso.</p></div>
+<button class="copiar lleno" data-de="quien" type="button" aria-live="polite">Copiar mensaje</button></div>
+<ol style="margin-top:36px">
+<li><b>Compara con la lista de tu router.</b> Es la más fiable: desde el ordenador pueden faltar aparatos apagados o dormidos.</li>
+<li><b>Descarta antes de sospechar.</b> Bombillas, enchufes, televisores y robots aspiradores salen a menudo con nombres raros. Apaga uno y mira si desaparece. Tu propio móvil también puede salir sin nombre.</li>
+<li><b>Si sobra alguno, cambia la clave del wifi</b> en la página de tu router. Pon una larga y nueva, con seguridad WPA2 o WPA3, y apaga el WPS si lo tienes.</li>
+<li><b>Vuelve a conectar lo tuyo.</b> Al cambiar la clave se desconecta todo: móviles, tele, impresora y bombillas.</li>
+</ol>
+<div class="aviso" style="margin:44px 0 0"><p><b>Hazlo solo en tu red.</b> Y no escribas tus claves en el chat: cámbialas tú en la página del router.</p></div>
+</div></section>
+</main>
+
+<section class="banda sigue"><div class="in">
+<img src="../arnau.jpg?v=3" alt="Arnau Maldo" width="200" height="200">
+<div><h2>Sígueme y <em>no te pierdas la próxima</em></h2><p>Trucos, agentes y automatizaciones que puedes usar hoy mismo. Cada vídeo, con su guía gratis.</p>
+<a class="btn" href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/><path d="M17.300 6.700h.01"/></svg>Seguir en Instagram</a><small>@arnaumaldo.ia</small></div>
+</div></section>
+
+<section class="banda"><div class="in">
+<h2>¿Te ha servido?</h2>
+<div class="dos conreel">
+<a class="reel" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener"><img src="reel.jpg" alt="Portada del vídeo" width="480" height="853" loading="lazy">Ver el vídeo</a>
+<div><h3>¿Quién frenaba tu wifi?</h3><p id="dicho" role="status">Elige, te copio la frase y tú la terminas en los comentarios.</p>
+<div class="elige">
+<button type="button" aria-pressed="false" data-c="En mi casa lo frenaba un programa...">Un programa</button>
+<button type="button" aria-pressed="false" data-c="Estaba conectado al wifi lento...">El wifi lento</button>
+<button type="button" aria-pressed="false" data-c="El vecino estaba pisando mi canal...">El canal del vecino</button>
+<button type="button" aria-pressed="false" data-c="Tenía un ajuste apagado...">Un ajuste apagado</button>
+<button type="button" aria-pressed="false" data-c="Por cable también iba lento...">Mi compañía</button>
+<button type="button" aria-pressed="false" data-c="Había un aparato desconocido y era...">Un desconocido</button>
+</div>
+<a class="btn" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Contarlo en el vídeo</a></div>
+<div><h3>¿A quién le va fatal el wifi?</h3><p>Envíale el vídeo.</p>
+<a class="btn" data-video href="https://www.instagram.com/arnaumaldo.ia/" target="_blank" rel="noopener">Enviarle el vídeo</a></div>
+</div></div></section>
+<div style="border-top:1px solid var(--linea)"></div>
+<section class="banda"><div class="in"><h2>Sigue con otra guía</h2><div class="fichas" id="otras">
+<a class="guia" href="../trampa/"><img src="../trampa/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Este correo es una estafa?</b><span>Descubre las cinco trampas con tu IA, sin pulsar nada</span></a>
+<a class="guia" href="../facturas/"><img src="../facturas/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Qué fugas tienen tus facturas?</b><span>Encuentra cobros repetidos, sumas mal hechas y subidas</span></a>
+<a class="guia" href="../pc-lento/"><img src="../pc-lento/objeto.jpg" alt="" width="900" height="800" loading="lazy"><b>¿Quién frena tu PC?</b><span>Encuentra la causa y arréglala sin formatear</span></a>
+</div><a class="btn lleno todas" href="../">Ver todas las guías</a></div></section>
+
+<script src="../guia.js?v=2"></script>
+<script src="../seguir.js?v=3"></script>
+</body>
+</html>
